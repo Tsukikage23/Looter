@@ -2,7 +2,6 @@ class Solution(object):
     def hammingWeight(self, n):
         count = 0
         while n > 0:
-            a = len(bin(n))-3
-            n -= 2**a
+            n = n & (n-1)
             count+=1
         return count
