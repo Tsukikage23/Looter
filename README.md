@@ -211,6 +211,7 @@
 | [2652-sum-multiples](https://github.com/Tsukikage23/Looter/tree/master/2652-sum-multiples) |
 | [2812-find-the-maximum-achievable-number](https://github.com/malescript34/Looter/tree/master/2812-find-the-maximum-achievable-number) |
 | [2824-check-if-the-number-is-fascinating](https://github.com/malescript34/Looter/tree/master/2824-check-if-the-number-is-fascinating) |
+| [2947-count-beautiful-substrings-i](https://github.com/Tsukikage23/Looter/tree/master/2947-count-beautiful-substrings-i) |
 | [3055-maximum-odd-binary-number](https://github.com/malescript34/Looter/tree/master/3055-maximum-odd-binary-number) |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/Tsukikage23/Looter/tree/master/3079-find-the-sum-of-encrypted-integers) |
 | [3099-harshad-number](https://github.com/malescript34/Looter/tree/master/3099-harshad-number) |
@@ -339,6 +340,7 @@
 | [2784-check-if-array-is-good](https://github.com/malescript34/Looter/tree/master/2784-check-if-array-is-good) |
 | [2824-check-if-the-number-is-fascinating](https://github.com/malescript34/Looter/tree/master/2824-check-if-the-number-is-fascinating) |
 | [2825-minimize-string-length](https://github.com/malescript34/Looter/tree/master/2825-minimize-string-length) |
+| [2947-count-beautiful-substrings-i](https://github.com/Tsukikage23/Looter/tree/master/2947-count-beautiful-substrings-i) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/malescript34/Looter/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3146-permutation-difference-between-two-strings](https://github.com/Tsukikage23/Looter/tree/master/3146-permutation-difference-between-two-strings) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Tsukikage23/Looter/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -511,6 +513,7 @@
 | [2825-minimize-string-length](https://github.com/malescript34/Looter/tree/master/2825-minimize-string-length) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/malescript34/Looter/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2887-sort-vowels-in-a-string](https://github.com/malescript34/Looter/tree/master/2887-sort-vowels-in-a-string) |
+| [2947-count-beautiful-substrings-i](https://github.com/Tsukikage23/Looter/tree/master/2947-count-beautiful-substrings-i) |
 | [3055-maximum-odd-binary-number](https://github.com/malescript34/Looter/tree/master/3055-maximum-odd-binary-number) |
 | [3146-permutation-difference-between-two-strings](https://github.com/Tsukikage23/Looter/tree/master/3146-permutation-difference-between-two-strings) |
 | [3174-clear-digits](https://github.com/malescript34/Looter/tree/master/3174-clear-digits) |
@@ -637,6 +640,7 @@
 | [2485-find-the-pivot-integer](https://github.com/malescript34/Looter/tree/master/2485-find-the-pivot-integer) |
 | [2508-maximum-sum-of-an-hourglass](https://github.com/malescript34/Looter/tree/master/2508-maximum-sum-of-an-hourglass) |
 | [2574-left-and-right-sum-differences](https://github.com/malescript34/Looter/tree/master/2574-left-and-right-sum-differences) |
+| [2947-count-beautiful-substrings-i](https://github.com/Tsukikage23/Looter/tree/master/2947-count-beautiful-substrings-i) |
 | [3904-smallest-stable-index-ii](https://github.com/malescript34/Looter/tree/master/3904-smallest-stable-index-ii) |
 | [4284-smallest-stable-index-i](https://github.com/malescript34/Looter/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/malescript34/Looter/tree/master/4285-smallest-stable-index-ii) |
@@ -809,6 +813,7 @@
 | [2106-find-greatest-common-divisor-of-array](https://github.com/malescript34/Looter/tree/master/2106-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/Tsukikage23/Looter/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Tsukikage23/Looter/tree/master/2427-number-of-common-factors) |
+| [2947-count-beautiful-substrings-i](https://github.com/Tsukikage23/Looter/tree/master/2947-count-beautiful-substrings-i) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -872,6 +877,7 @@
 | [2083-three-divisors](https://github.com/malescript34/Looter/tree/master/2083-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/Tsukikage23/Looter/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/malescript34/Looter/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2947-count-beautiful-substrings-i](https://github.com/Tsukikage23/Looter/tree/master/2947-count-beautiful-substrings-i) |
 | [2951-find-the-peaks](https://github.com/Tsukikage23/Looter/tree/master/2951-find-the-peaks) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Tsukikage23/Looter/tree/master/3745-maximize-expression-of-three-elements) |
 ## Prime Factorization
