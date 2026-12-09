@@ -561,6 +561,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/malescript34/Looter/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0572-subtree-of-another-tree](https://github.com/Tsukikage23/Looter/tree/master/0572-subtree-of-another-tree) |
 | [0812-rotate-string](https://github.com/malescript34/Looter/tree/master/0812-rotate-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/malescript34/Looter/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Z Algorithm
@@ -688,6 +689,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tsukikage23/Looter/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/malescript34/Looter/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/Tsukikage23/Looter/tree/master/0112-path-sum) |
+| [0572-subtree-of-another-tree](https://github.com/Tsukikage23/Looter/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -695,6 +697,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tsukikage23/Looter/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/malescript34/Looter/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/Tsukikage23/Looter/tree/master/0112-path-sum) |
+| [0572-subtree-of-another-tree](https://github.com/Tsukikage23/Looter/tree/master/0572-subtree-of-another-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -702,6 +705,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tsukikage23/Looter/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/malescript34/Looter/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/Tsukikage23/Looter/tree/master/0112-path-sum) |
+| [0572-subtree-of-another-tree](https://github.com/Tsukikage23/Looter/tree/master/0572-subtree-of-another-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -947,4 +951,8 @@
 | ------- |
 | [0278-first-bad-version](https://github.com/Tsukikage23/Looter/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Tsukikage23/Looter/tree/master/0374-guess-number-higher-or-lower) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/Tsukikage23/Looter/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
