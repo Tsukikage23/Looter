@@ -3,6 +3,6 @@ class Solution(object):
         a = ""
         for i in words:
             a+=i
-            if a == s:
-                return True
-        return False
+            if len(a) >= len(s):
+                break
+        return a == s
